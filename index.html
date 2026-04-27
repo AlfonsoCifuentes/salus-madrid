@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salus Madrid | Cuidado Dental y Salud Integral</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-med-blue { background-color: #0056b3; }
+        .text-med-blue { color: #0056b3; }
+        .bg-med-light { background-color: #f0f7ff; }
+        .border-med-blue { border-color: #0056b3; }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-white/90 backdrop-blur-md border-b border-slate-100 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-med-blue">Salus<span class="text-slate-400">Madrid</span></div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#inicio" class="hover:text-med-blue transition">Inicio</a>
+                <a href="#servicios" class="hover:text-med-blue transition">Servicios</a>
+                <a href="#equipo" class="hover:text-med-blue transition">Equipo</a>
+                <a href="#contacto" class="bg-med-blue text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Cita Previa</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative py-20 bg-med-light">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="inline-block px-3 py-1 bg-blue-100 text-med-blue text-xs font-bold rounded-full mb-4 tracking-wider uppercase">Excelencia en Salud</span>
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Tu sonrisa y salud, en las mejores manos.</h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">Combinamos tecnología de vanguardia con un trato humano y cercano. En Salus Madrid, nos enfocamos en resultados duraderos para tu bienestar integral.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contacto" class="bg-med-blue text-white px-8 py-3 rounded-lg text-center font-semibold shadow-lg shadow-blue-200 hover:scale-105 transition-transform">Reserva tu cita</a>
+                    <a href="#servicios" class="border border-med-blue text-med-blue px-8 py-3 rounded-lg text-center font-semibold hover:bg-white transition">Nuestros Servicios</a>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop" alt="Clínica Salus Madrid" class="rounded-2xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="servicios" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Especialidades Médicas</h2>
+                <div class="h-1 w-20 bg-med-blue mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Odontología -->
+                <div class="p-8 bg-white border border-slate-100 rounded-2xl shadow-sm hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-blue-50 text-med-blue rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Odontología Avanzada</h3>
+                    <p class="text-slate-600">Limpieza profunda, implantes, ortodoncia invisible y estética dental de alta precisión.</p>
+                </div>
+                <!-- Medicina General -->
+                <div class="p-8 bg-white border border-slate-100 rounded-2xl shadow-sm hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-blue-50 text-med-blue rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Chequeos Preventivos</h3>
+                    <p class="text-slate-600">Revisiones completas, análisis clínicos y seguimiento preventivo personalizado.</p>
+                </div>
+                <!-- Salud Bienestar -->
+                <div class="p-8 bg-white border border-slate-100 rounded-2xl shadow-sm hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-blue-50 text-med-blue rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fisioterapia y Deporte</h3>
+                    <p class="text-slate-600">Recuperación funcional, masoterapia y planes de rendimiento físico asistido.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipo" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Nuestro Equipo Médico</h2>
+                <div class="h-1 w-20 bg-med-blue mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="text-center group">
+                    <div class="relative mb-4 overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71f1536783?q=80&w=2070&auto=format&fit=crop" class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Dra. Elena Ruiz</h4>
+                    <p class="text-sm text-slate-500 uppercase tracking-wide">Directora Médica</p>
+                </div>
+                <div class="text-center group">
+                    <div class="relative mb-4 overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=2070&auto=format&fit=crop" class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Dr. Javier López</h4>
+                    <p class="text-sm text-slate-500 uppercase tracking-wide">Cirugía Bucal</p>
+                </div>
+                <div class="text-center group">
+                    <div class="relative mb-4 overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=1974&auto=format&fit=crop" class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Dra. Sara Montes</h4>
+                    <p class="text-sm text-slate-500 uppercase tracking-wide">Medicina Interna</p>
+                </div>
+                <div class="text-center group">
+                    <div class="relative mb-4 overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=2070&auto=format&fit=crop" class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Dr. Carlos Vaca</h4>
+                    <p class="text-sm text-slate-500 uppercase tracking-wide">Fisioterapia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section id="contacto" class="py-24">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-white border border-slate-100 shadow-2xl rounded-3xl overflow-hidden grid md:grid-cols-2">
+                <div class="bg-med-blue p-12 text-white flex flex-col justify-center">
+                    <h2 class="text-3xl font-bold mb-6">Tu salud no espera.</h2>
+                    <p class="mb-8 text-blue-100">Reserva tu primera consulta diagnóstica hoy mismo. Nuestro equipo te contactará en menos de 12 horas laborables.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            <span>+34 910 00 00 00</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            <span>C. Serrano 100, Madrid</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-12">
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Nombre Completo</label>
+                            <input type="text" placeholder="Ej: Juan Pérez" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Email</label>
+                            <input type="email" placeholder="tu@email.com" class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Especialidad</label>
+                            <select class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option>Odontología</option>
+                                <option>Medicina General</option>
+                                <option>Fisioterapia</option>
+                            </select>
+                        </div>
+                        <button class="w-full bg-med-blue text-white py-4 rounded-lg font-bold hover:bg-blue-700 transition">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:row justify-between items-center">
+            <div class="text-xl font-bold text-white mb-4 md:mb-0">Salus<span class="text-slate-500">Madrid</span></div>
+            <div class="text-sm">© 2026 Salus Madrid. Salud y Confianza.</div>
+        </div>
+    </footer>
+
+</body>
+</html>
